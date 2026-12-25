@@ -1,0 +1,368 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9885FF52B1BA69E89E726D00 /* PactSwift in Frameworks */ = {isa = PBXBuildFile; productRef = B8756A2D554E5D8A6C4E5E25 /* PactSwift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CA95962A528DDFC9A59E6CA9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 409E3100C94448410F11F1A1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EF70BCFAABA476CA17E364F8;
+			remoteInfo = AnimalApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B928BD2533C7A7FEA5802CFF /* AnimalApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnimalApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0B7C465A3154C8A91CA08630 /* AnimalAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AnimalAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0BE83AAAD6B9608574974B0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3B9909317F89783CB36F44E0 /* AnimalApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AnimalApp;
+			sourceTree = "<group>";
+		};
+		3B9205D023381A4473BD5008 /* AnimalAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AnimalAppTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		26C75BBE06144DE81FD7153C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		39795EA8D5F6C7C34664124F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9885FF52B1BA69E89E726D00 /* PactSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0069F14D054FB0F0AADA3F89 = {
+			isa = PBXGroup;
+			children = (
+				3B9909317F89783CB36F44E0 /* AnimalApp */,
+				3B9205D023381A4473BD5008 /* AnimalAppTests */,
+				A0BE83AAAD6B9608574974B0 /* Info.plist */,
+				2ED3CEAE87AC6FC4391F2744 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2ED3CEAE87AC6FC4391F2744 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B928BD2533C7A7FEA5802CFF /* AnimalApp.app */,
+				0B7C465A3154C8A91CA08630 /* AnimalAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EF70BCFAABA476CA17E364F8 /* AnimalApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF3F4A9C05EF93341D2B1D46 /* Build configuration list for PBXNativeTarget "AnimalApp" */;
+			buildPhases = (
+				D1BA5C7F89FBD0F36A6E3639 /* Sources */,
+				26C75BBE06144DE81FD7153C /* Frameworks */,
+				7D7FA0F3094BDB5FB5D7EB2F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3B9909317F89783CB36F44E0 /* AnimalApp */,
+			);
+			name = AnimalApp;
+			packageProductDependencies = (
+			);
+			productName = AnimalApp;
+			productReference = B928BD2533C7A7FEA5802CFF /* AnimalApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8EB1E8B36D51E6905DF3BEE2 /* AnimalAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17F02AEC74FFED7CBBE7FD84 /* Build configuration list for PBXNativeTarget "AnimalAppTests" */;
+			buildPhases = (
+				57E700EE2B23EAED83EE6928 /* Sources */,
+				39795EA8D5F6C7C34664124F /* Frameworks */,
+				13AB80BB03F96B9580538A46 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6AF92945338B0EB440166F5E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3B9205D023381A4473BD5008 /* AnimalAppTests */,
+			);
+			name = AnimalAppTests;
+			packageProductDependencies = (
+				B8756A2D554E5D8A6C4E5E25 /* PactSwift */,
+			);
+			productName = AnimalAppTests;
+			productReference = 0B7C465A3154C8A91CA08630 /* AnimalAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		409E3100C94448410F11F1A1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					EF70BCFAABA476CA17E364F8 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					8EB1E8B36D51E6905DF3BEE2 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = EF70BCFAABA476CA17E364F8;
+					};
+				};
+			};
+			buildConfigurationList = 723234C59741E76872C84F2D /* Build configuration list for PBXProject "AnimalApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0069F14D054FB0F0AADA3F89;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9C1B4F048FE2D00704AAE979 /* XCRemoteSwiftPackageReference "pact-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2ED3CEAE87AC6FC4391F2744 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EF70BCFAABA476CA17E364F8 /* AnimalApp */,
+				8EB1E8B36D51E6905DF3BEE2 /* AnimalAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7D7FA0F3094BDB5FB5D7EB2F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13AB80BB03F96B9580538A46 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D1BA5C7F89FBD0F36A6E3639 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57E700EE2B23EAED83EE6928 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6AF92945338B0EB440166F5E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EF70BCFAABA476CA17E364F8 /* AnimalApp */;
+			targetProxy = CA95962A528DDFC9A59E6CA9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7E4EA68F19E55EBB17BD9057 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		52B602B403598ECE92D6A052 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F5F3BC2E1E6A6260D58DDA33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AnimalApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C8B1370E7AF0A94456E67E80 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AnimalApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		98F7BE85B6C31B0814FBC163 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AnimalAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AnimalApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AnimalApp";
+			};
+			name = Debug;
+		};
+		611BEAA6EDB3B5C365984ACD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AnimalAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AnimalApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AnimalApp";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		723234C59741E76872C84F2D /* Build configuration list for PBXProject "AnimalApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E4EA68F19E55EBB17BD9057 /* Debug */,
+				52B602B403598ECE92D6A052 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BF3F4A9C05EF93341D2B1D46 /* Build configuration list for PBXNativeTarget "AnimalApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5F3BC2E1E6A6260D58DDA33 /* Debug */,
+				C8B1370E7AF0A94456E67E80 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		17F02AEC74FFED7CBBE7FD84 /* Build configuration list for PBXNativeTarget "AnimalAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98F7BE85B6C31B0814FBC163 /* Debug */,
+				611BEAA6EDB3B5C365984ACD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9C1B4F048FE2D00704AAE979 /* XCRemoteSwiftPackageReference "pact-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pact-foundation/pact-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B8756A2D554E5D8A6C4E5E25 /* PactSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9C1B4F048FE2D00704AAE979 /* XCRemoteSwiftPackageReference "pact-swift" */;
+			productName = PactSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 409E3100C94448410F11F1A1 /* Project object */;
+}

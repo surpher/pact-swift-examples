@@ -1,0 +1,24 @@
+{
+  "originHash" : "1e7fbbfe044de4902c51dad42bf5f71d0933aceb8ced3091dc925b45badb4830",
+  "pins" : [
+    {
+      "identity" : "pact-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/pact-foundation/pact-swift",
+      "state" : {
+        "revision" : "6c79dd12b033ad310c6e91775916570e397e56dc",
+        "version" : "2.0.0"
+      }
+    },
+    {
+      "identity" : "pact-swift-xcframework",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/pact-foundation/pact-swift-xcframework",
+      "state" : {
+        "revision" : "21c64b4626695d803a7b85145394964194b34921",
+        "version" : "0.5.12"
+      }
+    }
+  ],
+  "version" : 3
+}
