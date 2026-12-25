@@ -11,9 +11,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # Setting DEVELOPER_DIR instead leaves xcodebuild without any simulators
       - name: Use Xcode 26.3
         run: sudo xcode-select -switch /Applications/Xcode_26.3.app
+
+      # On a fresh runner the simulators can take over a minute to appear, and xcodebuild gives up before that
+      - name: Load the simulators
+        run: xcrun simctl list devices available
 
       - name: Test the consumer and write the contract
         working-directory: Consumer
@@ -24,6 +27,7 @@ jobs:
             -project AnimalApp.xcodeproj \
             -scheme AnimalApp \
             -destination "platform=iOS Simulator,name=iPhone 17 Pro,OS=26.2" \
+            -destination-timeout 300 \
             | xcbeautify
 
       # Uses the contract that the previous step has just written
