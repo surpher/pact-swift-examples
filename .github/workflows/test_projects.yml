@@ -1,105 +1,32 @@
-name: PactSwift - Consumer
+name: Examples
 
 on: [push, workflow_dispatch, repository_dispatch]
 
-env:
-  DEVELOPER_DIR: "/Applications/Xcode_16.1.app/Contents/Developer"
-
 jobs:
   test_projects:
-    name: iOS Concurrency
-    runs-on: macOS-15
-
-    env:
-      PACTFLOW_TOKEN: ${{ secrets.PACTFLOW_TOKEN }}
+    name: Consumer and provider
+    runs-on: macos-15
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
-      - name: Run tests
+      # Setting DEVELOPER_DIR instead leaves xcodebuild without any simulators
+      - name: Use Xcode 26.3
+        run: sudo xcode-select -switch /Applications/Xcode_26.3.app
+
+      - name: Test the consumer and write the contract
+        working-directory: Consumer
         run: |
-          ls -la
-          cd Pact-Concurrency
-          ls -la
-          set -o pipefail && xcodebuild test -project Pact-Concurrency.xcodeproj -scheme Pact-Concurrency -destination "platform=iOS Simulator,name=iPhone 16 Pro" | xcbeautify
+          set -o pipefail
+          xcodebuild -resolvePackageDependencies -project AnimalApp.xcodeproj -scheme AnimalApp
+          xcodebuild test \
+            -project AnimalApp.xcodeproj \
+            -scheme AnimalApp \
+            -destination "platform=iOS Simulator,name=iPhone 17 Pro,OS=26.2" \
+            | xcbeautify
 
-    # steps:
-    #   - name: Checkout repository
-    #     uses: actions/checkout@v3
-
-    #   - name: Prepare the tools
-    #     run: |
-    #       brew tap thii/xcbeautify https://github.com/thii/xcbeautify.git
-    #       brew install xcbeautify
-
-    #   - name: Run tests
-    #     run: |
-    #       cd Pact-iOS-SPM-Example
-    #       set -o pipefail && xcodebuild test -project AnimalClient.xcodeproj -scheme AnimalClient -destination "platform=iOS Simulator,name=iPhone 16 Pro" | xcbeautify
-
-
-  # test_iOS_SPM_ObjC:
-  #   name: iOS (Obj-C) SPM
-  #   runs-on: macOS-15
-
-  #   steps:
-  #     - name: Checkout repository
-  #       uses: actions/checkout@v3
-
-  #     - name: Prepare the tools
-  #       run: |
-  #         brew tap thii/xcbeautify https://github.com/thii/xcbeautify.git
-  #         brew install xcbeautify
-
-  #     - name: Run tests
-  #       run: |
-  #         cd Pact-iOS-ObjC-Example
-  #         set -o pipefail && xcodebuild clean test -project Pact-iOS-ObjC-Example.xcodeproj -scheme Pact-iOS-ObjC-Example -destination "platform=iOS Simulator,name=iPhone 16 Pro" | xcbeautify
-
-  # test_macOS_SPM:
-  #   name: macOS SPM
-  #   runs-on: macOS-15
-
-  #   steps:
-  #     - name: Checkout repository
-  #       uses: actions/checkout@v3
-
-  #     - name: Prepare the tools
-  #       run: |
-  #         brew tap thii/xcbeautify https://github.com/thii/xcbeautify.git
-  #         brew install xcbeautify
-
-  #     - name: Run tests
-  #       run: |
-  #         cd Pact-macOS-SPM-Example
-  #         set -o pipefail && xcodebuild test -project Pact-macOS-SPM-Example.xcodeproj -scheme Pact-macOS-SPM-Example -destination "platform=macOS" | xcbeautify
-
-  # test_ubuntu:
-  #   name: Ubuntu Linux
-  #   runs-on: ubuntu-latest
-
-  #   steps:
-  #     - uses: fwal/setup-swift@v1
-  #     - name: Get swift version
-  #       run: swift --version
-
-  #     - name: Checkout repository
-  #       uses: actions/checkout@v3
-
-  #     - name: Cache Rust libs
-  #       uses: actions/cache@v2
-  #       env:
-  #         cache-name: cache-rust-libs-pactswift-linux
-  #       with:
-  #         path: pact-foundation/rust/target/release
-  #         key: ${{ runner.os }}-build-${{ env.cache-name }}-${{ hashFiles('**/Pact-Linux/Package.resolved') }}
-  #         restore-keys: |
-  #           ${{ runner.os }}-build-${{ env.cache-name }}-
-  #           ${{ runner.os }}-build-
-  #           ${{ runner.os }}-
-
-  #     - name: Build Run Test
-  #       run: |
-  #         cd Pact-Linux-Consumer
-  #         Support/build_test
+      # Uses the contract that the previous step has just written
+      - name: Verify the provider
+        working-directory: Provider
+        run: swift test --disable-swift-testing

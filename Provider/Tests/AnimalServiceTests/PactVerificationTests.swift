@@ -66,9 +66,9 @@ final class PactVerificationTests: XCTestCase {
         await withCheckedContinuation { continuation in
             DispatchQueue.global().async {
                 let options = ProviderVerifier.Options(
-                    provider: .init(url: URL(string: "http://127.0.0.1"), port: port),
+                    provider: .init(url: URL(string: "http://localhost"), port: port),
                     pactsSource: .files([pactFile.path()]),
-                    stateChangeURL: URL(string: "http://127.0.0.1:\(port)/pact/provider-states")
+                    stateChangeURL: URL(string: "http://localhost:\(port)/pact/provider-states")
                 )
                 continuation.resume(returning: ProviderVerifier().verify(options: options))
             }
